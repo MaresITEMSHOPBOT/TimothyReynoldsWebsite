@@ -1,15 +1,976 @@
-<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width, initial-scale=1.0"><meta name=description content=""><meta name=author content=""><link rel="shortcut icon" href=/ico/favicon.png><title>Timothy Reynolds Portfolio</title><!-- Bootstrap core CSS --><link rel=stylesheet href=../../css/nivo-gallery.css type=text/css media=screen><link href=/css/bootstrap.css rel=stylesheet><link href=/css/font-awesome.min.css rel=stylesheet><!-- Custom styles for this template --><link href=/css/main.css rel=stylesheet><script src=/js/Chart.js></script><!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries --><!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
-    <![endif]--></head><body class=home><!-- Fixed navbar --><div class="navbar navbar-inverse navbar-fixed-top"><div class=container><div class=navbar-header><button type=button class=navbar-toggle data-toggle=collapse data-target=.navbar-collapse><span class=icon-bar></span> <span class=icon-bar></span> <span class=icon-bar></span></button> <a class=navbar-brand href=index.html>H<i class="fa fa-circle"></i>ME</a></div><div class="navbar-collapse collapse"><ul class="nav navbar-nav navbar-right"><li><a href=Timothy_Reynolds_Resume.pdf>RESUME</a></li><li><a href=portfolio.html>PORTFOLIO</a></li><!-- <li ><a href="contact.html">CONTACT ME</a></li> --></ul></div><!--/.nav-collapse --></div></div><div id=headerwrap><div class=container><div class="col-lg-8 col-lg-offset-2"><h1>Timothy M. Reynolds</h1><h2>Game UI Programmer and Engineer</h2></div></div><!-- container --></div><!-- headerwrap --><div id=section-blue><div class=container><div class="col-lg-8 col-lg-offset-2"><h4>ABOUT</h4><p>Hello! I'm a game programmer currently looking for a new opportunity to work on an exciting game project that will let me test my limits and grow personally. My specialization is geared towards UI and tools development, working on the Fortnite game while at Epic Games. I have also worked at EA Sports while working on Madden 2017. Through work at these companies and my studies, I am experienced in several programming languages including C++ and C#. I also have experience in engine and graphics development, including DirectX and OpenGL.</p></div></div><!-- container --></div><!--
-	<div id="r">
-		<div class="container">
-			<div class="row centered">
-				<div class="col-lg-8 col-lg-offset-2">
-					<h4>WE ARE STORYTELLERS. BRANDS ARE OUR SUBJECTS. DESIGN IS OUR VOICE.</h4>
-					<p>We believe ideas come from everyone, everywhere. At BlackTie, everyone within our agency walls is a designer in their own right. And there are a few principles we believe—and we believe everyone should believe—about our design craft. These truths drive us, motivate us, and ultimately help us redefine the power of design.</p>
-				</div>
-			</div>
-		</div>
-	</div>--><!-- FOOTER --><div id=f><div class=container><div class="row centered"><a href=https://www.facebook.com/timothy.reynolds.543><i class="fa fa-facebook"></i></a><a href=http://www.linkedin.com/pub/timothy-reynolds/52/19a/631><i class="fa fa-linkedin"></i></a><a href=https://github.com/tmr9209><i class="fa fa-github"></i></a></div><!-- row --></div><!-- container --></div><!-- Footer --><!-- Bootstrap core JavaScript
-    ================================================== --><!-- Placed at the end of the document so the pages load faster --><script src=https://code.jquery.com/jquery-1.10.2.min.js></script><script src=/js/bootstrap.min.js></script></body></html>
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARES — Jsme to co nosíme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #050907; --bg-soft: #0B1411; --bg-card: #0F1B17; --bg-elev: #142420;
+  --green-deep: #0F3327; --green: #2B7A5E; --green-light: #5CB397; --green-glow: rgba(92,179,151,0.15);
+  --cream: #F2EFE6; --cream-dim: #A8A599; --coral: #E07A5F;
+  --line: rgba(242,239,230,0.08); --line-strong: rgba(242,239,230,0.18);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--cream); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9998; opacity: 0.04; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' /%3E%3C/svg%3E"); }
+.stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; background-image: radial-gradient(1px 1px at 10% 20%, rgba(242,239,230,0.5), transparent), radial-gradient(1px 1px at 80% 30%, rgba(242,239,230,0.3), transparent), radial-gradient(1px 1px at 30% 70%, rgba(242,239,230,0.4), transparent), radial-gradient(2px 2px at 70% 80%, rgba(92,179,151,0.25), transparent), radial-gradient(1px 1px at 50% 50%, rgba(242,239,230,0.3), transparent), radial-gradient(1px 1px at 15% 90%, rgba(242,239,230,0.35), transparent), radial-gradient(1px 1px at 90% 60%, rgba(242,239,230,0.3), transparent); opacity: 0.5; }
+
+/* Loader */
+.loader { position: fixed; inset: 0; background: var(--bg); z-index: 10000; display: flex; flex-direction: column; align-items: center; justify-content: center; animation: loaderOut 1.8s ease 1.6s forwards; }
+.loader-text { font-family: 'Caveat', cursive; font-weight: 600; font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--cream); opacity: 0; animation: loaderIn 1s ease forwards; }
+.loader-sub { font-size: 0.75rem; letter-spacing: 0.35em; color: var(--green-light); text-transform: uppercase; opacity: 0; margin-top: 1rem; animation: loaderIn 1s ease 0.3s forwards; }
+@keyframes loaderIn { to { opacity: 1; } }
+@keyframes loaderOut { to { opacity: 0; visibility: hidden; } }
+
+/* Nav */
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 1.2rem 2rem; backdrop-filter: blur(20px); background: rgba(5,9,7,0.7); border-bottom: 1px solid var(--line); }
+.nav-logo { font-family: 'Caveat', cursive; font-weight: 700; font-size: 2rem; color: var(--cream); transform: rotate(-3deg); display: inline-block; text-decoration: none; justify-self: start; }
+.nav-links { display: flex; gap: 2.2rem; list-style: none; font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; }
+.nav-links a { color: var(--cream); text-decoration: none; transition: color 0.3s; }
+.nav-links a:hover { color: var(--green-light); }
+.nav-right { display: flex; gap: 1rem; align-items: center; justify-self: end; }
+.nav-cart { background: transparent; border: 1px solid var(--cream); color: var(--cream); padding: 0.55rem 1.2rem; border-radius: 100px; font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; cursor: pointer; transition: all 0.3s; display: flex; align-items: center; gap: 0.5rem; font-family: inherit; }
+.nav-cart:hover { background: var(--cream); color: var(--bg); }
+.cart-count { background: var(--coral); color: var(--bg); border-radius: 100px; min-width: 22px; height: 22px; padding: 0 6px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 500; }
+.cart-count:empty { display: none; }
+
+section { position: relative; z-index: 1; }
+
+/* HERO */
+.hero { min-height: 100vh; padding: 8rem 2rem 4rem; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; max-width: 1500px; margin: 0 auto; position: relative; }
+.hero::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 70% 50%, var(--green-glow) 0%, transparent 55%); pointer-events: none; }
+.hero-content { position: relative; z-index: 2; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--green-light); margin-bottom: 2rem; opacity: 0; animation: rise 1s ease 2.2s forwards; }
+.hero-eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--green-light); }
+.hero-logo { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(5rem, 12vw, 10rem); color: var(--cream); line-height: 0.9; transform: rotate(-3deg); display: inline-block; opacity: 0; animation: rise 1.4s cubic-bezier(0.215, 0.61, 0.355, 1) 2.4s forwards; margin-bottom: 1.5rem; }
+.hero-tagline { font-family: 'Caveat', cursive; font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--cream); font-weight: 500; margin-bottom: 2rem; opacity: 0; animation: rise 1.2s ease 2.8s forwards; }
+.hero-body { font-size: 1.05rem; color: var(--cream-dim); line-height: 1.7; max-width: 460px; margin-bottom: 2.5rem; opacity: 0; animation: rise 1.2s ease 3.1s forwards; }
+.hero-cta { display: inline-flex; align-items: center; gap: 0.8rem; padding: 1.1rem 2.2rem; background: var(--cream); color: var(--bg); text-decoration: none; border-radius: 100px; font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; font-weight: 500; transition: all 0.4s; opacity: 0; animation: rise 1.2s ease 3.4s forwards; }
+.hero-cta:hover { background: var(--coral); color: var(--cream); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(224,122,95,0.3); }
+.hero-cta-secondary { margin-left: 1.5rem; color: var(--cream); text-decoration: none; font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; opacity: 0; animation: rise 1.2s ease 3.5s forwards; }
+.hero-cta-secondary:hover { color: var(--green-light); }
+
+.hero-product { position: relative; aspect-ratio: 4/5; max-height: 80vh; opacity: 0; animation: rise 1.5s ease 2.6s forwards; }
+.hero-product-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 35% 30%, #1A4D40 0%, #0F2A22 40%, #060C09 100%); border-radius: 8px; overflow: hidden; }
+.hero-product-bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 30% 25%, rgba(92,179,151,0.15), transparent 50%), radial-gradient(circle at 75% 85%, rgba(0,0,0,0.5), transparent 50%); }
+.hero-product-meta { position: absolute; bottom: 2rem; left: 2rem; right: 2rem; display: flex; justify-content: space-between; align-items: flex-end; z-index: 2; }
+.hero-product-meta .left { font-family: 'Caveat', cursive; font-size: 1.4rem; color: var(--cream); }
+.hero-product-meta .right { font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--cream); }
+.hoodie-render { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 2rem; z-index: 1; }
+.hoodie-render svg { width: 100%; height: 100%; filter: drop-shadow(0 30px 60px rgba(0,0,0,0.5)); }
+
+/* Marquee */
+.hero-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 1.2rem 0; overflow: hidden; white-space: nowrap; background: var(--bg-soft); }
+.hero-strip-inner { display: inline-flex; gap: 4rem; animation: marquee 30s linear infinite; font-family: 'Fraunces', serif; font-style: italic; font-size: 0.9rem; color: var(--cream-dim); }
+.hero-strip-inner span::before { content: '◇'; margin-right: 4rem; color: var(--green-light); }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Sections */
+.section-label { display: inline-flex; align-items: center; gap: 0.8rem; font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--green-light); margin-bottom: 1.5rem; }
+.section-label::before { content: ''; width: 30px; height: 1px; background: var(--green-light); }
+.section-title { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.section-title em { font-style: italic; color: var(--green-light); }
+
+/* SHOP */
+.shop { padding: 8rem 2rem; max-width: 1500px; margin: 0 auto; }
+.shop-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 4rem; flex-wrap: wrap; gap: 2rem; }
+.shop-header p { color: var(--cream-dim); max-width: 400px; line-height: 1.7; }
+.filters { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.filter { padding: 0.5rem 1.1rem; border: 1px solid var(--line-strong); border-radius: 100px; background: transparent; color: var(--cream-dim); cursor: pointer; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; transition: all 0.3s; font-family: inherit; }
+.filter.active, .filter:hover { background: var(--cream); color: var(--bg); border-color: var(--cream); }
+.products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.product { cursor: pointer; position: relative; transition: transform 0.4s; }
+.product:hover { transform: translateY(-6px); }
+.product-image { aspect-ratio: 4/5; background: radial-gradient(ellipse at 35% 30%, #1A2C24 0%, #0F1B17 45%, #060C09 100%); border-radius: 6px; overflow: hidden; position: relative; margin-bottom: 1.2rem; border: 1px solid var(--line); transition: border-color 0.4s; }
+.product-image::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 70% 90%, rgba(0,0,0,0.5), transparent 45%); pointer-events: none; }
+.product:hover .product-image { border-color: var(--green); }
+.product-badge { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: var(--coral); color: var(--bg); padding: 0.3rem 0.7rem; border-radius: 4px; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; }
+.product-img-svg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 2rem; }
+.product-img-svg svg { width: 100%; height: 100%; transition: transform 0.6s; }
+.product:hover .product-img-svg svg { transform: scale(1.05); }
+.product-quick { position: absolute; bottom: 1rem; left: 1rem; right: 1rem; background: rgba(5,9,7,0.9); backdrop-filter: blur(10px); color: var(--cream); padding: 0.8rem; border-radius: 4px; text-align: center; font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase; opacity: 0; transform: translateY(10px); transition: all 0.4s; z-index: 2; }
+.product:hover .product-quick { opacity: 1; transform: translateY(0); }
+.product-name { font-family: 'Fraunces', serif; font-weight: 400; font-size: 1.2rem; margin-bottom: 0.3rem; }
+.product-cat { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--cream-dim); margin-bottom: 0.6rem; }
+.product-price { font-family: 'Fraunces', serif; font-weight: 400; color: var(--green-light); font-size: 1rem; }
+
+/* Manifest */
+.manifest-section { background: var(--bg-soft); padding: 10rem 2rem; text-align: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.manifest-section .quote { font-family: 'Fraunces', serif; font-weight: 300; font-style: italic; font-size: clamp(1.8rem, 4.5vw, 3.6rem); line-height: 1.25; max-width: 1000px; margin: 0 auto 2rem; letter-spacing: -0.01em; }
+.manifest-section .quote em { color: var(--green-light); font-weight: 400; }
+.manifest-section .sign { font-family: 'Caveat', cursive; font-size: 1.6rem; color: var(--coral); }
+
+/* Motifs */
+.motifs-intro { text-align: center; padding: 8rem 2rem 4rem; max-width: 800px; margin: 0 auto; position: relative; }
+.motifs-intro::before { content: '#OpenYourEyes'; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-8deg); font-family: 'Caveat', cursive; font-size: clamp(7rem, 16vw, 14rem); color: rgba(92,179,151,0.05); pointer-events: none; white-space: nowrap; z-index: 0; }
+.motifs-intro > * { position: relative; z-index: 1; }
+.motifs-intro p { color: var(--cream-dim); margin-top: 1.5rem; line-height: 1.7; }
+.motifs { max-width: 1400px; margin: 0 auto 8rem; padding: 0 2rem; display: grid; gap: 2rem; }
+.motif { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; padding: 5rem 0; border-top: 1px solid var(--line); }
+.motif:nth-child(even) .motif-visual { order: 2; }
+.motif-visual { aspect-ratio: 1; background: var(--bg-soft); border-radius: 8px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; cursor: pointer; border: 1px solid var(--line); transition: border-color 0.4s; }
+.motif-visual:hover { border-color: var(--green); }
+.motif-visual svg { width: 70%; height: 70%; transition: transform 0.6s; }
+.motif-visual:hover svg { transform: scale(1.04); }
+.floating-letters { position: absolute; inset: 0; pointer-events: none; }
+.floating-letters span { position: absolute; font-family: 'Fraunces', serif; font-style: italic; color: var(--green-light); font-size: 1.1rem; letter-spacing: 0.2em; opacity: 0.6; animation: floatLetter 8s ease-in-out infinite; }
+@keyframes floatLetter { 0%,100% { transform: translate(0,0); } 25% { transform: translate(8px,-6px); } 50% { transform: translate(-4px,-10px); } 75% { transform: translate(6px,4px); } }
+.motif-num { font-family: 'Caveat', cursive; font-size: 4rem; color: var(--coral); line-height: 0.8; margin-bottom: 1rem; }
+.motif-info h3 { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1; margin-bottom: 1.5rem; }
+.motif-words { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+.motif-word { font-family: 'Fraunces', serif; font-size: 0.74rem; letter-spacing: 0.25em; padding: 0.5rem 1rem; border: 1px solid var(--line-strong); border-radius: 100px; color: var(--green-light); background: rgba(43,122,94,0.06); }
+.motif-meaning { color: var(--cream-dim); line-height: 1.7; font-size: 1rem; }
+.motif-meaning strong { color: var(--cream); font-weight: 400; font-family: 'Fraunces', serif; font-style: italic; }
+
+/* Cart drawer */
+.cart-drawer { position: fixed; top: 0; right: 0; height: 100vh; width: 100%; max-width: 460px; background: var(--bg); border-left: 1px solid var(--line); z-index: 200; transform: translateX(100%); transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); display: flex; flex-direction: column; }
+.cart-drawer.open { transform: translateX(0); }
+.cart-overlay { position: fixed; inset: 0; background: rgba(5,9,7,0.6); backdrop-filter: blur(4px); z-index: 199; opacity: 0; pointer-events: none; transition: opacity 0.4s; }
+.cart-overlay.show { opacity: 1; pointer-events: auto; }
+.cart-header { padding: 1.5rem 2rem; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+.cart-header h3 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 1.4rem; }
+.cart-close { background: none; border: none; color: var(--cream); cursor: pointer; font-size: 1.5rem; padding: 0.5rem; }
+.cart-items { flex: 1; overflow-y: auto; padding: 1.5rem 2rem; }
+.cart-empty { text-align: center; color: var(--cream-dim); padding: 4rem 0; font-family: 'Caveat', cursive; font-size: 1.5rem; }
+.cart-item { display: grid; grid-template-columns: 70px 1fr auto; gap: 1rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); align-items: center; }
+.cart-item-img { width: 70px; height: 90px; background: var(--bg-card); border-radius: 4px; display: flex; align-items: center; justify-content: center; padding: 0.4rem; }
+.cart-item-img svg { width: 100%; height: 100%; }
+.cart-item-name { font-family: 'Fraunces', serif; font-size: 0.95rem; margin-bottom: 0.2rem; }
+.cart-item-variant { font-size: 0.65rem; letter-spacing: 0.15em; color: var(--cream-dim); text-transform: uppercase; margin-bottom: 0.4rem; }
+.cart-item-price { font-family: 'Fraunces', serif; color: var(--green-light); font-size: 0.95rem; }
+.cart-item-remove { background: none; border: none; color: var(--cream-dim); cursor: pointer; font-size: 1.1rem; padding: 0.3rem; transition: color 0.3s; }
+.cart-item-remove:hover { color: var(--coral); }
+.cart-footer { padding: 1.5rem 2rem; border-top: 1px solid var(--line); background: var(--bg-soft); }
+.cart-total { display: flex; justify-content: space-between; margin-bottom: 1.2rem; font-family: 'Fraunces', serif; font-size: 1.2rem; }
+.cart-total .value { color: var(--green-light); }
+.cart-checkout { width: 100%; padding: 1.1rem; background: var(--coral); color: var(--bg); border: none; border-radius: 100px; font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; cursor: pointer; transition: all 0.3s; font-weight: 500; font-family: inherit; }
+.cart-checkout:hover { background: var(--cream); }
+.cart-note { text-align: center; margin-top: 0.8rem; font-size: 0.72rem; color: var(--cream-dim); }
+
+/* Modal */
+.modal { position: fixed; inset: 0; z-index: 250; display: none; align-items: center; justify-content: center; padding: 2rem; background: rgba(5,9,7,0.85); backdrop-filter: blur(10px); }
+.modal.open { display: flex; animation: modalIn 0.4s ease; }
+@keyframes modalIn { from { opacity: 0; } to { opacity: 1; } }
+.modal-card { background: var(--bg-soft); border: 1px solid var(--line-strong); border-radius: 8px; width: 100%; max-width: 1000px; max-height: 92vh; overflow: auto; display: grid; grid-template-columns: 1fr 1fr; position: relative; }
+.modal-close { position: absolute; top: 1.2rem; right: 1.2rem; z-index: 5; background: rgba(5,9,7,0.7); border: 1px solid var(--line-strong); color: var(--cream); width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; transition: all 0.3s; backdrop-filter: blur(10px); }
+.modal-close:hover { background: var(--coral); border-color: var(--coral); color: var(--bg); }
+.modal-image { aspect-ratio: 1; background: radial-gradient(ellipse at 35% 30%, #1F3328 0%, #0F1B17 50%, #060C09 100%); display: flex; align-items: center; justify-content: center; padding: 3rem; position: relative; }
+.modal-image::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 70% 90%, rgba(0,0,0,0.4), transparent 50%); pointer-events: none; }
+.modal-image svg { width: 100%; height: 100%; }
+.modal-body { padding: 3rem; }
+.modal-cat { font-size: 0.7rem; letter-spacing: 0.3em; color: var(--green-light); text-transform: uppercase; margin-bottom: 0.8rem; }
+.modal-title { font-family: 'Fraunces', serif; font-weight: 300; font-size: 2.2rem; line-height: 1.05; margin-bottom: 1rem; }
+.modal-price { font-family: 'Fraunces', serif; font-size: 1.6rem; color: var(--green-light); margin-bottom: 1.5rem; }
+.modal-desc { color: var(--cream-dim); line-height: 1.7; margin-bottom: 2rem; font-size: 0.95rem; }
+.variant-group { margin-bottom: 1.5rem; }
+.variant-label { font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--cream-dim); margin-bottom: 0.7rem; }
+.variant-options { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.variant { padding: 0.6rem 1.2rem; border: 1px solid var(--line-strong); background: transparent; color: var(--cream); border-radius: 100px; cursor: pointer; font-size: 0.78rem; transition: all 0.3s; min-width: 50px; text-align: center; font-family: inherit; }
+.variant.selected { border-color: var(--green-light); background: var(--green-glow); color: var(--green-light); }
+.modal-add { width: 100%; padding: 1.2rem; background: var(--coral); color: var(--bg); border: none; border-radius: 100px; font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; cursor: pointer; transition: all 0.3s; font-weight: 500; margin-top: 1rem; font-family: inherit; }
+.modal-add:hover { background: var(--cream); transform: translateY(-2px); }
+.modal-meta { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: 0.78rem; color: var(--cream-dim); line-height: 1.8; }
+.modal-meta div { display: flex; justify-content: space-between; }
+
+/* Toast */
+.toast { position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(120px); background: var(--green); color: var(--cream); padding: 1rem 2rem; border-radius: 100px; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; z-index: 300; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+/* Subscription, acronym, crowd */
+.subscription { padding: 8rem 2rem; background: var(--bg-soft); }
+.sub-inner { max-width: 1400px; margin: 0 auto; }
+.sub-header { text-align: center; margin-bottom: 4rem; max-width: 700px; margin-inline: auto; }
+.sub-header p { color: var(--cream-dim); margin-top: 1.5rem; line-height: 1.7; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 1100px; margin: 0 auto; }
+.plan { background: var(--bg-card); border: 1px solid var(--line); border-radius: 8px; padding: 2.5rem 2rem; position: relative; transition: all 0.4s; }
+.plan:hover { border-color: var(--green); transform: translateY(-4px); }
+.plan.featured { border-color: var(--green-light); background: linear-gradient(180deg, var(--bg-card) 0%, var(--green-glow) 100%); }
+.plan.featured::before { content: 'Nejoblíbenější'; position: absolute; top: -10px; right: 2rem; background: var(--coral); color: var(--bg); font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.3rem 0.8rem; border-radius: 4px; font-weight: 500; }
+.plan-name { font-family: 'Caveat', cursive; font-size: 2.4rem; color: var(--green-light); margin-bottom: 0.3rem; }
+.plan-period { font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--cream-dim); margin-bottom: 1.5rem; }
+.plan-features { list-style: none; margin-bottom: 2rem; }
+.plan-features li { padding: 0.6rem 0; border-bottom: 1px solid var(--line); font-size: 0.85rem; display: flex; gap: 0.6rem; }
+.plan-features li::before { content: '◇'; color: var(--green-light); font-size: 0.7rem; margin-top: 0.3rem; }
+.plan-cta { width: 100%; padding: 1rem; background: transparent; border: 1px solid var(--cream); color: var(--cream); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; border-radius: 100px; cursor: pointer; transition: all 0.3s; font-family: inherit; }
+.plan-cta:hover { background: var(--cream); color: var(--bg); }
+.plan.featured .plan-cta { background: var(--coral); border-color: var(--coral); color: var(--bg); }
+
+.acronym-section { padding: 8rem 2rem; max-width: 1400px; margin: 0 auto; text-align: center; }
+.acronym-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; margin-top: 3rem; text-align: left; }
+.acro { text-align: center; padding: 2.5rem 1rem; border: 1px solid var(--line); border-radius: 6px; transition: all 0.4s; background: var(--bg-card); }
+.acro:hover { border-color: var(--green); transform: translateY(-6px); }
+.acro-letter { font-family: 'Fraunces', serif; font-weight: 300; font-size: 4.5rem; line-height: 1; color: var(--green-light); margin-bottom: 0.8rem; }
+.acro-word { font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; margin-bottom: 0.8rem; }
+.acro-desc { font-size: 0.8rem; color: var(--cream-dim); line-height: 1.5; }
+
+.crowd-section { background: linear-gradient(135deg, var(--green-deep) 0%, var(--bg-soft) 60%, var(--bg) 100%); padding: 10rem 2rem; text-align: center; position: relative; overflow: hidden; }
+.crowd-section::before { content: '#OpenYourEyes'; position: absolute; bottom: -3rem; right: -3rem; font-family: 'Caveat', cursive; font-size: clamp(6rem, 14vw, 14rem); color: rgba(92,179,151,0.08); transform: rotate(-8deg); pointer-events: none; }
+.crowd-inner { max-width: 700px; margin: 0 auto; position: relative; z-index: 1; }
+.crowd-cta { display: inline-flex; align-items: center; gap: 0.8rem; padding: 1.2rem 3rem; background: var(--cream); color: var(--bg); font-size: 0.78rem; letter-spacing: 0.3em; text-transform: uppercase; text-decoration: none; border-radius: 100px; transition: all 0.3s; font-weight: 500; }
+.crowd-cta:hover { background: var(--coral); color: var(--cream); transform: translateY(-2px); }
+.crowd-progress { max-width: 500px; margin: 2rem auto 1.5rem; }
+.crowd-bar { height: 6px; background: var(--bg-card); border-radius: 100px; overflow: hidden; margin-bottom: 1rem; }
+.crowd-fill { height: 100%; width: 23%; background: linear-gradient(90deg, var(--green) 0%, var(--green-light) 100%); border-radius: 100px; position: relative; }
+.crowd-fill::after { content: ''; position: absolute; right: -2px; top: -3px; width: 12px; height: 12px; background: var(--cream); border-radius: 50%; }
+.crowd-stats { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--cream-dim); font-family: 'Fraunces', serif; }
+.crowd-stats strong { color: var(--green-light); font-weight: 400; font-style: italic; }
+
+footer { padding: 5rem 2rem 2rem; border-top: 1px solid var(--line); }
+.footer-inner { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; }
+.footer-brand .nav-logo { font-size: 3rem; }
+.footer-brand p { font-size: 0.85rem; color: var(--cream-dim); margin-top: 1rem; max-width: 300px; line-height: 1.6; }
+.footer-col h4 { font-size: 0.7rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--green-light); margin-bottom: 1.2rem; font-weight: 400; }
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 0.6rem; font-size: 0.88rem; }
+.footer-col a { color: var(--cream); text-decoration: none; opacity: 0.8; transition: opacity 0.3s; }
+.footer-col a:hover { opacity: 1; color: var(--green-light); }
+.footer-bottom { max-width: 1400px; margin: 4rem auto 0; padding: 2rem 0; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font-size: 0.7rem; color: var(--cream-dim); letter-spacing: 0.2em; text-transform: uppercase; }
+
+@media (max-width: 1024px) { .products { grid-template-columns: repeat(2, 1fr); } .acronym-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) {
+  nav { grid-template-columns: 1fr auto; padding: 1rem 1.2rem; }
+  .nav-links { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 2rem; padding: 7rem 1.2rem 3rem; }
+  .hero-product { max-height: 60vh; }
+  .products { grid-template-columns: 1fr; }
+  .motif { grid-template-columns: 1fr; gap: 2rem; padding: 3rem 0; }
+  .motif:nth-child(even) .motif-visual { order: 0; }
+  .plans { grid-template-columns: 1fr; }
+  .acronym-grid { grid-template-columns: 1fr; }
+  .modal-card { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 1rem; }
+  .shop, .subscription, .acronym-section, .crowd-section { padding: 5rem 1.2rem; }
+  .shop-header { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="loader">
+  <div class="loader-text">Otevři oči.</div>
+  <div class="loader-sub">#OpenYourEyes</div>
+</div>
+
+<nav>
+  <a href="#" class="nav-logo">Mares</a>
+  <ul class="nav-links">
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#motivy">Motivy</a></li>
+    <li><a href="#predplatne">Předplatné</a></li>
+    <li><a href="#mares">M.A.R.E.S</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="toggleCart()">Košík <span class="cart-count" id="cartCount"></span></button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Volume 01 · Open your eyes</div>
+    <h1 class="hero-logo">Mares</h1>
+    <div class="hero-tagline">Jsme to co nosíme.</div>
+    <p class="hero-body">První kolekce reversibilních mikin z recyklované bavlny. Tři motivy. Made-to-order v Portugalsku. Limitovaná edice 100 ks.</p>
+    <a href="#shop" class="hero-cta">Prozkoumat kolekci →</a>
+    <a href="#manifest" class="hero-cta-secondary">Manifest</a>
+  </div>
+  <div class="hero-product">
+    <div class="hero-product-bg"></div>
+    <div class="hoodie-render" id="heroHoodie"></div>
+    <div class="hero-product-meta"><div class="left">reversible 01 · srdce</div><div class="right">drop · Q2 2027</div></div>
+  </div>
+</section>
+
+<div class="hero-strip">
+  <div class="hero-strip-inner">
+    <span>Recyklovaná bavlna 400gsm</span><span>Made in Portugal</span><span>Bez plastového balení</span><span>1 ks = 1 strom</span><span>Made to order</span>
+    <span>Recyklovaná bavlna 400gsm</span><span>Made in Portugal</span><span>Bez plastového balení</span><span>1 ks = 1 strom</span><span>Made to order</span>
+  </div>
+</div>
+
+<section id="manifest" class="manifest-section">
+  <div class="section-label" style="justify-content: center;">Manifest</div>
+  <p class="quote">„To, co nosíme, nejen vyjadřuje naši osobnost, ale také to, <em>jak se chováme k naší planetě</em>."</p>
+  <p style="color: var(--cream-dim); max-width: 600px; margin: 0 auto 2rem; line-height: 1.7;">Recyklovaná bavlna. Balení bez plastů. Výroba až po objednávce. Část z každého prodeje jde do stromů a do mladých českých designérů.</p>
+  <span class="sign">— Adam Mareš, zakladatel</span>
+</section>
+
+<section id="shop" class="shop">
+  <div class="shop-header">
+    <div>
+      <div class="section-label">Drop 01 · Open Your Eyes</div>
+      <h2 class="section-title">Kolekce <em>jaro 2027</em>.</h2>
+      <p>Tři motivy. Tři významy. Jedna kolekce. Vyber si svůj kus z první edice.</p>
+    </div>
+    <div class="filters">
+      <button class="filter active" data-filter="all">Vše</button>
+      <button class="filter" data-filter="hoodie">Mikiny</button>
+      <button class="filter" data-filter="tshirt">Trička</button>
+      <button class="filter" data-filter="patch">Nášivky</button>
+    </div>
+  </div>
+  <div class="products" id="productGrid"></div>
+</section>
+
+<div class="motifs-intro" id="motivy">
+  <div class="section-label" style="justify-content: center;">Tři motivy</div>
+  <h2 class="section-title">Open <em>your</em> eyes.</h2>
+  <p>Svět je plný různých pohledů. Klíčem je dívat se z různých úhlů — to nás obohacuje a posouvá. Každý motiv je hra s písmeny, která mění význam podle toho, jak je čteš.</p>
+</div>
+
+<div class="motifs">
+  <article class="motif">
+    <div class="motif-visual" onclick="openModal(0)">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#F2EFE6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M 100 75 Q 110 65 125 67 Q 140 60 155 60 Q 170 58 185 65 Q 200 67 205 78"/>
+          <path d="M 150 60 Q 105 60 95 110 Q 90 145 100 175 Q 110 200 130 215 L 130 240 Q 100 245 95 270 L 205 270 Q 200 245 170 240 L 170 215 Q 190 200 200 175 Q 210 145 205 110 Q 195 60 150 60 Z"/>
+          <path d="M 100 100 Q 115 88 140 90"/><path d="M 160 90 Q 185 88 200 100"/>
+          <path d="M 105 115 Q 120 100 140 102"/><path d="M 160 102 Q 180 100 195 115"/>
+          <path d="M 110 138 Q 125 140 140 138" stroke-width="1.5"/>
+          <path d="M 160 138 Q 175 140 190 138" stroke-width="1.5"/>
+          <path d="M 148 145 L 145 175"/><path d="M 152 145 L 155 175"/>
+          <path d="M 142 175 Q 150 180 158 175" stroke-width="0.8"/>
+          <path d="M 138 195 Q 150 198 162 195"/><path d="M 140 197 Q 150 200 160 197" stroke-width="0.8"/>
+          <path d="M 135 215 Q 150 222 165 215" stroke-width="0.6" opacity="0.5"/>
+          <path d="M 150 60 L 153 80 L 148 92 L 152 105" stroke="#E07A5F" stroke-width="0.5" stroke-dasharray="2 2" opacity="0.6"/>
+          <circle cx="120" cy="160" r="0.6" fill="#F2EFE6" opacity="0.4"/>
+          <circle cx="180" cy="170" r="0.5" fill="#F2EFE6" opacity="0.4"/>
+        </g>
+      </svg>
+      <div class="floating-letters">
+        <span style="top: 12%; left: 6%; animation-delay: 0s;">LIE</span>
+        <span style="top: 22%; right: 6%; animation-delay: 1s;">LIVE</span>
+        <span style="bottom: 22%; left: 4%; animation-delay: 2s;">DIE</span>
+        <span style="bottom: 12%; right: 8%; animation-delay: 3s;">DIVE</span>
+      </div>
+    </div>
+    <div class="motif-info">
+      <div class="motif-num">01</div>
+      <h3>Slepá socha.</h3>
+      <div class="motif-words"><span class="motif-word">LIE</span><span class="motif-word">LIVE</span><span class="motif-word">DIE</span><span class="motif-word">DIVE</span></div>
+      <p class="motif-meaning"><strong>Život je plný protikladů.</strong> Stejná písmena, dvě cesty. To, co zvolíš, určuje tvůj pohled na svět. I když čelíš špatným věcem, je důležité hledat to dobré, aby tvoje mysl zůstala zdravá.</p>
+    </div>
+  </article>
+
+  <article class="motif">
+    <div class="motif-visual" onclick="openModal(1)">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#F2EFE6" stroke-width="1.2" stroke-linecap="round">
+          <path d="M 50 105 Q 70 92 95 95 Q 115 100 130 110" stroke-width="2.5"/>
+          <path d="M 170 110 Q 185 100 205 95 Q 230 92 250 105" stroke-width="2.5"/>
+          <path d="M 45 145 Q 90 115 135 145" stroke-width="1.5"/>
+          <path d="M 45 145 Q 90 175 135 145"/>
+          <path d="M 60 130 L 58 122"/><path d="M 70 124 L 67 116"/><path d="M 80 121 L 78 113"/>
+          <path d="M 90 120 L 90 112"/><path d="M 100 121 L 103 113"/><path d="M 110 124 L 113 116"/><path d="M 120 130 L 122 122"/>
+          <circle cx="90" cy="148" r="24" stroke-width="1"/>
+          <circle cx="90" cy="148" r="11" fill="#0A1310" stroke="#E07A5F" stroke-width="0.8"/>
+          <text x="90" y="152" text-anchor="middle" font-family="Fraunces" font-size="7" fill="#E07A5F" font-style="italic" letter-spacing="1">LOVE</text>
+          <circle cx="96" cy="143" r="2.5" fill="#F2EFE6"/>
+          <path d="M 165 145 Q 210 115 255 145" stroke-width="1.5"/>
+          <path d="M 165 145 Q 210 175 255 145"/>
+          <path d="M 180 130 L 178 122"/><path d="M 190 124 L 187 116"/><path d="M 200 121 L 198 113"/>
+          <path d="M 210 120 L 210 112"/><path d="M 220 121 L 223 113"/><path d="M 230 124 L 233 116"/><path d="M 240 130 L 242 122"/>
+          <circle cx="210" cy="148" r="24" stroke-width="1"/>
+          <circle cx="210" cy="148" r="11" fill="#0A1310" stroke="#5CB397" stroke-width="0.8"/>
+          <text x="210" y="152" text-anchor="middle" font-family="Fraunces" font-size="7" fill="#5CB397" font-style="italic" letter-spacing="1">HATE</text>
+          <circle cx="216" cy="143" r="2.5" fill="#F2EFE6"/>
+          <path d="M 225 175 Q 230 195 235 220 Q 237 230 232 235" stroke="#5CB397" stroke-width="0.8" stroke-dasharray="2 2"/>
+          <ellipse cx="231" cy="225" rx="2.5" ry="4" fill="#5CB397" opacity="0.4"/>
+        </g>
+      </svg>
+      <div class="floating-letters">
+        <span style="top: 8%; left: 8%; animation-delay: 0.5s;">HAVE LOVE</span>
+        <span style="bottom: 10%; right: 6%; animation-delay: 2.5s;">HAVE HATE</span>
+      </div>
+    </div>
+    <div class="motif-info">
+      <div class="motif-num">02</div>
+      <h3>Oči ženy.</h3>
+      <div class="motif-words"><span class="motif-word">HAVE LOVE</span><span class="motif-word">HAVE HATE</span></div>
+      <p class="motif-meaning"><strong>Každý pohled je volba.</strong> Láska je hluboký závazek, který vyžaduje čas a péči. Nenávist nás naopak odvádí od štěstí a harmonie. Stejná písmena, opačné světy.</p>
+    </div>
+  </article>
+
+  <article class="motif">
+    <div class="motif-visual" onclick="openModal(2)">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#F2EFE6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M 165 75 Q 180 55 195 60 Q 215 65 215 95"/>
+          <path d="M 135 80 Q 120 70 110 85 Q 105 95 110 110" stroke-width="0.9"/>
+          <path d="M 150 100 Q 110 85 90 110 Q 70 145 90 180 Q 110 210 150 230 Q 190 210 210 180 Q 230 145 210 110 Q 190 85 150 100 Z"/>
+          <path d="M 145 225 L 150 235 L 155 225" stroke-width="0.8"/>
+          <path d="M 130 145 Q 150 160 170 145" stroke-width="0.7" opacity="0.7"/>
+          <path d="M 115 165 Q 150 180 185 165" stroke-width="0.7" opacity="0.6"/>
+          <path d="M 105 120 Q 115 135 110 155 Q 105 175 115 195" stroke-width="0.6" opacity="0.7"/>
+          <path d="M 195 120 Q 185 135 190 155 Q 195 175 185 195" stroke-width="0.6" opacity="0.7"/>
+          <path d="M 100 140 Q 95 155 100 170" stroke-width="0.4" opacity="0.5"/>
+          <path d="M 200 140 Q 205 155 200 170" stroke-width="0.4" opacity="0.5"/>
+          <path d="M 130 110 Q 145 115 155 112" stroke="#F2EFE6" stroke-width="1.5" opacity="0.3"/>
+        </g>
+      </svg>
+      <div class="floating-letters">
+        <span style="top: 8%; left: 12%; animation-delay: 0s;">HEART</span>
+        <span style="top: 18%; right: 5%; animation-delay: 1.2s;">EARTH</span>
+        <span style="bottom: 30%; left: 4%; animation-delay: 2.4s;">TEAR</span>
+        <span style="bottom: 18%; right: 12%; animation-delay: 3.6s;">HER</span>
+        <span style="top: 48%; left: 78%; animation-delay: 4s;">ART</span>
+        <span style="bottom: 8%; left: 30%; animation-delay: 5s;">HEAT</span>
+      </div>
+    </div>
+    <div class="motif-info">
+      <div class="motif-num">03</div>
+      <h3>Srdce.</h3>
+      <div class="motif-words"><span class="motif-word">HEART</span><span class="motif-word">EARTH</span><span class="motif-word">HEAT</span><span class="motif-word">TEAR</span><span class="motif-word">ART</span><span class="motif-word">HER</span></div>
+      <p class="motif-meaning"><strong>HEART a EARTH — stejná písmena.</strong> Srdce symbolizuje naše touhy, pohled na svět a spojení s ostatními. Vše souvisí se vším. Uvědomění si naší situace nás učí být vděční za to, co máme.</p>
+    </div>
+  </article>
+</div>
+
+<section id="mares" class="acronym-section">
+  <div class="section-label" style="justify-content: center;">Pět písmen, pět závazků</div>
+  <h2 class="section-title">M.A.R.E.S — <em>co znamená naše jméno</em>.</h2>
+  <div class="acronym-grid">
+    <div class="acro"><div class="acro-letter">M</div><div class="acro-word">Materials</div><div class="acro-desc">Recyklovaná bavlna, GOTS, žádné polyestery.</div></div>
+    <div class="acro"><div class="acro-letter">A</div><div class="acro-word">Adaptability</div><div class="acro-desc">Nadčasový design, kusy, které vydrží roky.</div></div>
+    <div class="acro"><div class="acro-letter">R</div><div class="acro-word">Recycling</div><div class="acro-desc">Bazar pro druhý život oblečení.</div></div>
+    <div class="acro"><div class="acro-letter">E</div><div class="acro-word">Environment</div><div class="acro-desc">Stromy, balení bez plastů, lokální výroba.</div></div>
+    <div class="acro"><div class="acro-letter">S</div><div class="acro-word">Sustainability</div><div class="acro-desc">Výroba až po objednávce. Žádné plýtvání.</div></div>
+  </div>
+</section>
+
+<section id="predplatne" class="subscription">
+  <div class="sub-inner">
+    <div class="sub-header">
+      <div class="section-label" style="justify-content: center;">Předplatné</div>
+      <h2 class="section-title">Tři způsoby, jak se <em>připojit</em>.</h2>
+      <p>Každá sezóna trvá 3 měsíce, každý měsíc odhalí nový produkt. Po skončení sezóny už není ke koupi — exkluzivita pro ty, kdo byli u toho.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-name">Měsíční</div>
+        <div class="plan-period">990 Kč / měsíc</div>
+        <ul class="plan-features"><li>1 produkt měsíčně</li><li>Předběžný přístup</li><li>Komunita Mares</li><li>Možnost zrušit kdykoli</li></ul>
+        <button class="plan-cta">Vybrat měsíční</button>
+      </div>
+      <div class="plan featured">
+        <div class="plan-name">Sezónní</div>
+        <div class="plan-period">2 700 Kč / 3 měsíce</div>
+        <ul class="plan-features"><li>3 produkty (1 měsíčně)</li><li>Ponožky zdarma</li><li>Číslovaná edice</li><li>Sleva 10 % na bazar</li><li>Brzký přístup před launch</li></ul>
+        <button class="plan-cta">Vybrat sezónní</button>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Roční</div>
+        <div class="plan-period">9 900 Kč / rok</div>
+        <ul class="plan-features"><li>4 sezóny = 12 produktů</li><li>Vlastní design + procenta</li><li>VIP přístup ke kolaboracím</li><li>Limitovaná ročenka</li><li>2 ponožky + bazar 20 %</li></ul>
+        <button class="plan-cta">Vybrat roční</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="crowd-section">
+  <div class="crowd-inner">
+    <div class="section-label" style="justify-content: center;">Crowdfunding</div>
+    <h2 class="section-title">Buď u <em>začátku</em>.</h2>
+    <p style="color: var(--cream-dim); line-height: 1.7; margin-bottom: 2rem;">Spouštíme první kolekci přes Hithit. Tvoje podpora dělá rozdíl mezi vizí a realitou — a ty získáš ten nejlepší ranní úlovek: kus z první edice, předtím, než ji uvidí svět.</p>
+    <div class="crowd-progress">
+      <div class="crowd-bar"><div class="crowd-fill"></div></div>
+      <div class="crowd-stats"><span><strong>184 320 Kč</strong> z 800 000 Kč</span><span><strong>23 %</strong> · 42 dní zbývá</span></div>
+    </div>
+    <a href="#" class="crowd-cta">Podpořit na Hithit →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="nav-logo">Mares</span>
+      <p>Jsme to co nosíme. Recyklovaná bavlna, vyrobeno v Portugalsku, navrženo v Praze.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul><li><a href="#shop">Kolekce 01</a></li><li><a href="#predplatne">Předplatné</a></li><li><a href="#">Bazar</a></li><li><a href="#">Dárkové poukazy</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>O nás</h4>
+      <ul><li><a href="#manifest">Manifest</a></li><li><a href="#mares">M.A.R.E.S</a></li><li><a href="#">Designéři</a></li><li><a href="#">Journal</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Spojení</h4>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">TikTok</a></li><li><a href="#">hello@mares.cz</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Mares · Adam Mareš</span>
+    <span>#OpenYourEyes</span>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Tvůj košík</h3>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Celkem</span><span class="value" id="cartTotal">0 Kč</span></div>
+    <button class="cart-checkout" onclick="checkout()">Pokračovat k pokladně →</button>
+    <p class="cart-note">Made-to-order · doručení 4–6 týdnů · 1 ks = 1 strom</p>
+  </div>
+</aside>
+
+<!-- Modal -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-card">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-image" id="modalImage"></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">Přidáno do košíku ✓</div>
+
+<script>
+const PRODUCTS = [
+  { id: 0, name: 'Hoodie · Slepá socha', cat: 'hoodie', category: 'Mikiny', price: 3800, badge: 'Drop 01',
+    desc: 'Reversibilní mikina z recyklované bavlny 400 g/m². Strana A: tmavá oceán. Strana B: písek. Motiv „Slepá socha" — život je plný protikladů.',
+    svg: 'hoodie1', sizes: ['XS','S','M','L','XL'], colors: ['#0F1B17','#D4A084'] },
+  { id: 1, name: 'Hoodie · Oči ženy', cat: 'hoodie', category: 'Mikiny', price: 3800, badge: 'Drop 01',
+    desc: 'Reversibilní mikina, motiv „Oči ženy" — láska v jednom oku, nenávist v druhém. HAVE LOVE / HAVE HATE. Volba je tvoje.',
+    svg: 'hoodie2', sizes: ['XS','S','M','L','XL'], colors: ['#0F1B17','#D4A084'] },
+  { id: 2, name: 'Hoodie · Srdce', cat: 'hoodie', category: 'Mikiny', price: 3800, badge: 'Drop 01',
+    desc: 'Reversibilní mikina, motiv „Srdce" — HEART a EARTH, stejná písmena, stejná věc. Vše souvisí se vším.',
+    svg: 'hoodie3', sizes: ['XS','S','M','L','XL'], colors: ['#0F1B17','#D4A084'] },
+  { id: 3, name: 'Tričko · Open Your Eyes', cat: 'tshirt', category: 'Trička', price: 1290, badge: null,
+    desc: 'Klasické tričko z 100% recyklované bavlny 220 g/m². Tisk vodou rozpustnými barvami. Logo + #OpenYourEyes na hrudi.',
+    svg: 'tshirt', sizes: ['XS','S','M','L','XL'], colors: ['#0F1B17','#F2EFE6'] },
+  { id: 4, name: 'Nášivka · Heart', cat: 'patch', category: 'Nášivky', price: 290, badge: 'Modulární',
+    desc: 'Vyšívaná nášivka pro snap-button systém mikiny. Vyměň si motiv kdykoli. Průměr 80 mm.',
+    svg: 'patch1', sizes: ['One size'], colors: ['#5CB397'] },
+  { id: 5, name: 'Nášivka · Earth', cat: 'patch', category: 'Nášivky', price: 290, badge: 'Modulární',
+    desc: 'Druhá nášivka ze série. Stejné snap-buttony, jiný význam. Sběratelská hodnota.',
+    svg: 'patch2', sizes: ['One size'], colors: ['#E07A5F'] }
+];
+
+const STATE = { cart: [], filter: 'all', currentProduct: null, size: null, color: null };
+
+function hoodieSVG(variant) {
+  const variants = {
+    hoodie1: { accent: '#D4A084', letter: 'L', motif: 'Slepá socha' },
+    hoodie2: { accent: '#5CB397', letter: 'O', motif: 'Oči ženy' },
+    hoodie3: { accent: '#E07A5F', letter: 'H', motif: 'Srdce' }
+  };
+  const v = variants[variant] || variants.hoodie1;
+  const u = variant + '-' + Math.random().toString(36).slice(2, 6);
+  return `<svg viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <linearGradient id="body-${u}" x1="20%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#324E43"/>
+        <stop offset="35%" stop-color="#1F3328"/>
+        <stop offset="75%" stop-color="#0E1A15"/>
+        <stop offset="100%" stop-color="#060C09"/>
+      </linearGradient>
+      <radialGradient id="bodyLight-${u}" cx="35%" cy="35%" r="55%">
+        <stop offset="0%" stop-color="#3B5B4E" stop-opacity="0.55"/>
+        <stop offset="100%" stop-color="#1F3328" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="sleeve-${u}" x1="0%" y1="0%" x2="100%" y2="20%">
+        <stop offset="0%" stop-color="#1A2C24"/>
+        <stop offset="50%" stop-color="#0E1A15"/>
+        <stop offset="100%" stop-color="#060C09"/>
+      </linearGradient>
+      <linearGradient id="sleeveR-${u}" x1="0%" y1="0%" x2="100%" y2="20%">
+        <stop offset="0%" stop-color="#0E1A15"/>
+        <stop offset="50%" stop-color="#060C09"/>
+        <stop offset="100%" stop-color="#040806"/>
+      </linearGradient>
+      <radialGradient id="hood-${u}" cx="50%" cy="30%" r="65%">
+        <stop offset="0%" stop-color="#28453C"/>
+        <stop offset="55%" stop-color="#152822"/>
+        <stop offset="100%" stop-color="#080F0C"/>
+      </radialGradient>
+      <radialGradient id="hoodInner-${u}" cx="50%" cy="40%" r="60%">
+        <stop offset="0%" stop-color="#000000"/>
+        <stop offset="100%" stop-color="#0A1310"/>
+      </radialGradient>
+      <linearGradient id="pocket-${u}" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#0A1310" stop-opacity="0.7"/>
+        <stop offset="100%" stop-color="#020403" stop-opacity="0.9"/>
+      </linearGradient>
+      <linearGradient id="cuff-${u}" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#0E1A15"/>
+        <stop offset="100%" stop-color="#020403"/>
+      </linearGradient>
+    </defs>
+
+    <ellipse cx="250" cy="578" rx="190" ry="14" fill="rgba(0,0,0,0.55)" opacity="0.7"/>
+    <ellipse cx="250" cy="582" rx="140" ry="6" fill="rgba(0,0,0,0.7)"/>
+
+    <path d="M 130 220 Q 92 248 72 318 Q 60 410 68 488 L 76 500 L 138 478 L 148 380 Q 150 295 150 230 Z"
+          fill="url(#sleeve-${u})" stroke="#1A2C24" stroke-width="0.4"/>
+    <path d="M 138 240 Q 130 290 134 380 L 130 470" stroke="#000" stroke-width="0.6" fill="none" opacity="0.35"/>
+    <path d="M 105 280 Q 100 360 102 450" stroke="#000" stroke-width="0.4" fill="none" opacity="0.25"/>
+    <path d="M 76 480 Q 105 495 138 478 L 138 506 Q 105 522 70 510 Z" fill="url(#cuff-${u})" stroke="#000" stroke-width="0.3"/>
+    <line x1="80" y1="488" x2="135" y2="487" stroke="#000" stroke-width="0.3" opacity="0.5"/>
+    <line x1="78" y1="494" x2="137" y2="494" stroke="#000" stroke-width="0.3" opacity="0.45"/>
+    <line x1="76" y1="500" x2="138" y2="500" stroke="#000" stroke-width="0.3" opacity="0.4"/>
+
+    <path d="M 370 220 Q 408 248 428 318 Q 440 410 432 488 L 424 500 L 362 478 L 352 380 Q 350 295 350 230 Z"
+          fill="url(#sleeveR-${u})" stroke="#1A2C24" stroke-width="0.4"/>
+    <path d="M 362 240 Q 370 290 366 380 L 370 470" stroke="#000" stroke-width="0.6" fill="none" opacity="0.45"/>
+    <path d="M 395 280 Q 400 360 398 450" stroke="#000" stroke-width="0.4" fill="none" opacity="0.35"/>
+    <path d="M 424 480 Q 395 495 362 478 L 362 506 Q 395 522 430 510 Z" fill="url(#cuff-${u})" stroke="#000" stroke-width="0.3"/>
+    <line x1="365" y1="488" x2="420" y2="487" stroke="#000" stroke-width="0.3" opacity="0.5"/>
+    <line x1="363" y1="494" x2="422" y2="494" stroke="#000" stroke-width="0.3" opacity="0.45"/>
+    <line x1="362" y1="500" x2="424" y2="500" stroke="#000" stroke-width="0.3" opacity="0.4"/>
+
+    <path d="M 148 222 Q 138 248 132 290 L 122 540 Q 250 562 378 540 L 368 290 Q 362 248 352 222 L 320 208 Q 250 244 180 208 Z"
+          fill="url(#body-${u})" stroke="#1A2C24" stroke-width="0.4"/>
+    <path d="M 148 222 Q 138 248 132 290 L 122 540 Q 250 562 378 540 L 368 290 Q 362 248 352 222 L 320 208 Q 250 244 180 208 Z"
+          fill="url(#bodyLight-${u})"/>
+
+    <path d="M 250 246 L 250 535" stroke="#000" stroke-width="0.4" opacity="0.22"/>
+    <path d="M 175 320 Q 188 400 178 480" stroke="#000" stroke-width="0.6" opacity="0.32" fill="none"/>
+    <path d="M 325 320 Q 312 400 322 480" stroke="#000" stroke-width="0.6" opacity="0.32" fill="none"/>
+    <path d="M 205 380 Q 212 430 215 490" stroke="#000" stroke-width="0.4" opacity="0.22" fill="none"/>
+    <path d="M 295 380 Q 288 430 285 490" stroke="#000" stroke-width="0.4" opacity="0.22" fill="none"/>
+    <path d="M 235 410 Q 240 460 240 510" stroke="#000" stroke-width="0.3" opacity="0.16" fill="none"/>
+    <path d="M 265 410 Q 260 460 260 510" stroke="#000" stroke-width="0.3" opacity="0.16" fill="none"/>
+
+    <path d="M 162 388 Q 250 410 338 388 L 354 510 L 146 510 Z" fill="url(#pocket-${u})"/>
+    <path d="M 162 388 Q 250 410 338 388" stroke="#000" stroke-width="0.7" fill="none" opacity="0.65"/>
+    <path d="M 165 400 Q 178 440 188 478" stroke="#000" stroke-width="0.5" opacity="0.55" fill="none"/>
+    <path d="M 335 400 Q 322 440 312 478" stroke="#000" stroke-width="0.5" opacity="0.55" fill="none"/>
+
+    <path d="M 122 540 Q 250 562 378 540 L 380 560 Q 250 583 120 560 Z" fill="url(#cuff-${u})" stroke="#000" stroke-width="0.3"/>
+    <line x1="126" y1="546" x2="375" y2="552" stroke="#000" stroke-width="0.3" opacity="0.55"/>
+    <line x1="124" y1="552" x2="377" y2="558" stroke="#000" stroke-width="0.3" opacity="0.5"/>
+    <line x1="122" y1="558" x2="379" y2="564" stroke="#000" stroke-width="0.3" opacity="0.45"/>
+
+    <path d="M 180 208 Q 178 105 250 80 Q 322 105 320 208 L 320 226 Q 250 252 180 226 Z"
+          fill="url(#hood-${u})" stroke="#1A2C24" stroke-width="0.4"/>
+
+    <path d="M 195 220 Q 250 248 305 220 L 298 240 Q 250 256 202 240 Z"
+          fill="url(#hoodInner-${u})" opacity="0.95"/>
+    <ellipse cx="250" cy="234" rx="55" ry="9" fill="#000" opacity="0.5"/>
+
+    <path d="M 193 112 Q 208 165 195 218" stroke="#000" stroke-width="0.7" opacity="0.4" fill="none"/>
+    <path d="M 307 112 Q 292 165 305 218" stroke="#000" stroke-width="0.7" opacity="0.4" fill="none"/>
+    <path d="M 218 92 Q 224 150 218 215" stroke="#000" stroke-width="0.5" opacity="0.32" fill="none"/>
+    <path d="M 282 92 Q 276 150 282 215" stroke="#000" stroke-width="0.5" opacity="0.32" fill="none"/>
+    <path d="M 245 82 Q 246 140 248 210" stroke="#000" stroke-width="0.3" opacity="0.22" fill="none"/>
+
+    <path d="M 180 208 Q 250 235 320 208" stroke="#28453C" stroke-width="0.6" fill="none"/>
+
+    <path d="M 226 224 Q 224 260 228 305" stroke="#F2EFE6" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M 274 224 Q 276 260 272 305" stroke="#F2EFE6" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M 227 226 Q 225 260 229 304" stroke="#000" stroke-width="0.6" stroke-linecap="round" fill="none" opacity="0.4"/>
+    <path d="M 273 226 Q 275 260 271 304" stroke="#000" stroke-width="0.6" stroke-linecap="round" fill="none" opacity="0.4"/>
+    <ellipse cx="228" cy="305" rx="3" ry="5" fill="#0A1310" stroke="#F2EFE6" stroke-width="0.6"/>
+    <ellipse cx="272" cy="305" rx="3" ry="5" fill="#0A1310" stroke="#F2EFE6" stroke-width="0.6"/>
+
+    <g transform="translate(250, 350)">
+      <rect x="-45" y="-32" width="90" height="68" fill="none" stroke="${v.accent}" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.42" rx="3"/>
+      <circle cx="-38" cy="-25" r="3.5" fill="#1A1714" stroke="${v.accent}" stroke-width="0.5"/>
+      <circle cx="-38" cy="-25" r="1.2" fill="${v.accent}" opacity="0.7"/>
+      <circle cx="38" cy="-25" r="3.5" fill="#1A1714" stroke="${v.accent}" stroke-width="0.5"/>
+      <circle cx="38" cy="-25" r="1.2" fill="${v.accent}" opacity="0.7"/>
+      <circle cx="-38" cy="29" r="3.5" fill="#1A1714" stroke="${v.accent}" stroke-width="0.5"/>
+      <circle cx="-38" cy="29" r="1.2" fill="${v.accent}" opacity="0.7"/>
+      <circle cx="38" cy="29" r="3.5" fill="#1A1714" stroke="${v.accent}" stroke-width="0.5"/>
+      <circle cx="38" cy="29" r="1.2" fill="${v.accent}" opacity="0.7"/>
+      <circle cx="0" cy="2" r="24" fill="rgba(10,19,16,0.92)" stroke="${v.accent}" stroke-width="0.7"/>
+      <circle cx="0" cy="2" r="20" fill="none" stroke="${v.accent}" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.5"/>
+      <text x="0" y="11" text-anchor="middle" font-family="Fraunces" font-size="24" fill="${v.accent}" font-style="italic" font-weight="300">${v.letter}</text>
+    </g>
+
+    <g transform="translate(160, 500)">
+      <rect x="-13" y="-3.5" width="26" height="10" rx="1.2" fill="#D4A084" opacity="0.92"/>
+      <text x="0" y="3.5" text-anchor="middle" font-family="Caveat" font-size="7.5" fill="#0A1310" font-weight="700">Mares</text>
+    </g>
+  </svg>`;
+}
+
+function tshirtSVG() {
+  const u = 'ts-' + Math.random().toString(36).slice(2, 6);
+  return `<svg viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <linearGradient id="tbody-${u}" x1="20%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#2A453B"/>
+        <stop offset="40%" stop-color="#152822"/>
+        <stop offset="100%" stop-color="#060C09"/>
+      </linearGradient>
+      <radialGradient id="tlight-${u}" cx="38%" cy="38%" r="55%">
+        <stop offset="0%" stop-color="#385D4F" stop-opacity="0.5"/>
+        <stop offset="100%" stop-color="#152822" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="tcollar-${u}" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#080F0C"/>
+        <stop offset="100%" stop-color="#0E1A15"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="250" cy="578" rx="170" ry="12" fill="rgba(0,0,0,0.5)" opacity="0.7"/>
+    <ellipse cx="250" cy="582" rx="120" ry="5" fill="rgba(0,0,0,0.6)"/>
+
+    <path d="M 160 195 Q 105 218 80 248 L 50 320 L 105 345 L 122 295 Q 125 290 130 290 L 132 540 Q 250 562 368 540 L 370 290 Q 375 290 378 295 L 395 345 L 450 320 L 420 248 Q 395 218 340 195 L 305 210 Q 250 240 195 210 Z"
+          fill="url(#tbody-${u})" stroke="#1A2C24" stroke-width="0.4"/>
+    <path d="M 160 195 Q 105 218 80 248 L 50 320 L 105 345 L 122 295 Q 125 290 130 290 L 132 540 Q 250 562 368 540 L 370 290 Q 375 290 378 295 L 395 345 L 450 320 L 420 248 Q 395 218 340 195 L 305 210 Q 250 240 195 210 Z"
+          fill="url(#tlight-${u})"/>
+
+    <path d="M 195 210 Q 250 240 305 210 L 312 222 Q 250 252 188 222 Z" fill="url(#tcollar-${u})" stroke="#1A2C24" stroke-width="0.3"/>
+    <path d="M 195 210 Q 250 240 305 210" stroke="#000" stroke-width="0.5" fill="none" opacity="0.5"/>
+
+    <path d="M 80 248 Q 78 280 105 345" stroke="#000" stroke-width="0.5" opacity="0.4" fill="none"/>
+    <path d="M 420 248 Q 422 280 395 345" stroke="#000" stroke-width="0.5" opacity="0.4" fill="none"/>
+
+    <path d="M 175 280 Q 188 380 178 510" stroke="#000" stroke-width="0.5" opacity="0.3" fill="none"/>
+    <path d="M 325 280 Q 312 380 322 510" stroke="#000" stroke-width="0.5" opacity="0.3" fill="none"/>
+    <path d="M 220 380 Q 222 450 220 520" stroke="#000" stroke-width="0.3" opacity="0.18" fill="none"/>
+    <path d="M 280 380 Q 278 450 280 520" stroke="#000" stroke-width="0.3" opacity="0.18" fill="none"/>
+
+    <path d="M 132 540 Q 250 562 368 540 L 370 555 Q 250 578 130 555 Z" fill="#040806" opacity="0.7"/>
+
+    <text x="250" y="370" text-anchor="middle" font-family="Caveat" font-size="42" fill="#F2EFE6" font-weight="700" transform="rotate(-3 250 370)">Mares</text>
+    <text x="250" y="395" text-anchor="middle" font-family="DM Sans" font-size="9.5" fill="#5CB397" letter-spacing="4.5" opacity="0.85">#OPENYOUREYES</text>
+    <line x1="220" y1="408" x2="280" y2="408" stroke="#5CB397" stroke-width="0.4" opacity="0.5"/>
+  </svg>`;
+}
+
+function patchSVG(color) {
+  const u = 'p-' + Math.random().toString(36).slice(2, 6);
+  return `<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <radialGradient id="pbg-${u}" cx="35%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#1F3328"/>
+        <stop offset="50%" stop-color="#0E1A15"/>
+        <stop offset="100%" stop-color="#040806"/>
+      </radialGradient>
+      <radialGradient id="prim-${u}" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="${color}" stop-opacity="0"/>
+        <stop offset="90%" stop-color="${color}" stop-opacity="0.15"/>
+        <stop offset="100%" stop-color="${color}" stop-opacity="0.3"/>
+      </radialGradient>
+    </defs>
+    <ellipse cx="120" cy="218" rx="80" ry="6" fill="rgba(0,0,0,0.5)"/>
+    <circle cx="120" cy="118" r="98" fill="url(#pbg-${u})" stroke="${color}" stroke-width="3"/>
+    <circle cx="120" cy="118" r="98" fill="url(#prim-${u})"/>
+    <g opacity="0.5" stroke="${color}" stroke-width="0.4" fill="none">
+      <circle cx="120" cy="118" r="94" stroke-dasharray="1 2"/>
+      <circle cx="120" cy="118" r="88" stroke-dasharray="0.5 3" opacity="0.6"/>
+    </g>
+    <g opacity="0.18">
+      ${Array.from({length: 24}, (_, i) => {
+        const a = (i / 24) * Math.PI * 2;
+        const x1 = 120 + Math.cos(a) * 88;
+        const y1 = 118 + Math.sin(a) * 88;
+        const x2 = 120 + Math.cos(a) * 96;
+        const y2 = 118 + Math.sin(a) * 96;
+        return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="1"/>`;
+      }).join('')}
+    </g>
+    <text x="120" y="140" text-anchor="middle" font-family="Fraunces" font-size="62" fill="${color}" font-style="italic" font-weight="300">H</text>
+    <text x="120" y="185" text-anchor="middle" font-family="DM Sans" font-size="8" fill="${color}" letter-spacing="3.5" opacity="0.85" font-weight="400">MARES · 01</text>
+    <circle cx="120" cy="118" r="2.5" fill="${color}" opacity="0.3"/>
+  </svg>`;
+}
+
+function patch2SVG(color) {
+  const u = 'p2-' + Math.random().toString(36).slice(2, 6);
+  return `<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <radialGradient id="pbg-${u}" cx="35%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#1F3328"/>
+        <stop offset="50%" stop-color="#0E1A15"/>
+        <stop offset="100%" stop-color="#040806"/>
+      </radialGradient>
+      <radialGradient id="prim-${u}" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="${color}" stop-opacity="0"/>
+        <stop offset="90%" stop-color="${color}" stop-opacity="0.15"/>
+        <stop offset="100%" stop-color="${color}" stop-opacity="0.3"/>
+      </radialGradient>
+    </defs>
+    <ellipse cx="120" cy="218" rx="80" ry="6" fill="rgba(0,0,0,0.5)"/>
+    <circle cx="120" cy="118" r="98" fill="url(#pbg-${u})" stroke="${color}" stroke-width="3"/>
+    <circle cx="120" cy="118" r="98" fill="url(#prim-${u})"/>
+    <g opacity="0.5" stroke="${color}" stroke-width="0.4" fill="none">
+      <circle cx="120" cy="118" r="94" stroke-dasharray="1 2"/>
+      <circle cx="120" cy="118" r="88" stroke-dasharray="0.5 3" opacity="0.6"/>
+    </g>
+    <g opacity="0.18">
+      ${Array.from({length: 24}, (_, i) => {
+        const a = (i / 24) * Math.PI * 2;
+        const x1 = 120 + Math.cos(a) * 88;
+        const y1 = 118 + Math.sin(a) * 88;
+        const x2 = 120 + Math.cos(a) * 96;
+        const y2 = 118 + Math.sin(a) * 96;
+        return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="1"/>`;
+      }).join('')}
+    </g>
+    <text x="120" y="140" text-anchor="middle" font-family="Fraunces" font-size="62" fill="${color}" font-style="italic" font-weight="300">E</text>
+    <text x="120" y="185" text-anchor="middle" font-family="DM Sans" font-size="8" fill="${color}" letter-spacing="3.5" opacity="0.85" font-weight="400">MARES · 02</text>
+    <circle cx="120" cy="118" r="2.5" fill="${color}" opacity="0.3"/>
+  </svg>`;
+}
+
+function getProductSVG(p) {
+  if (p.svg === 'tshirt') return tshirtSVG();
+  if (p.svg === 'patch1') return patchSVG(p.colors[0]);
+  if (p.svg === 'patch2') return patch2SVG(p.colors[0]);
+  return hoodieSVG(p.svg);
+}
+
+function renderProducts() {
+  const grid = document.getElementById('productGrid');
+  const filtered = STATE.filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.cat === STATE.filter);
+  grid.innerHTML = filtered.map(p => `
+    <div class="product" onclick="openModal(${p.id})">
+      <div class="product-image">
+        ${p.badge ? `<div class="product-badge">${p.badge}</div>` : ''}
+        <div class="product-img-svg">${getProductSVG(p)}</div>
+        <div class="product-quick">Rychlý náhled →</div>
+      </div>
+      <div class="product-cat">${p.category}</div>
+      <div class="product-name">${p.name}</div>
+      <div class="product-price">${p.price.toLocaleString('cs-CZ')} Kč</div>
+    </div>
+  `).join('');
+}
+
+document.querySelectorAll('.filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    STATE.filter = btn.dataset.filter;
+    renderProducts();
+  });
+});
+
+function openModal(id) {
+  const p = PRODUCTS[id];
+  STATE.currentProduct = p;
+  STATE.size = p.sizes[1] || p.sizes[0];
+  STATE.color = p.colors[0];
+  document.getElementById('modalImage').innerHTML = getProductSVG(p);
+  document.getElementById('modalBody').innerHTML = `
+    <div class="modal-cat">${p.category}${p.badge ? ' · ' + p.badge : ''}</div>
+    <h2 class="modal-title">${p.name}</h2>
+    <div class="modal-price">${p.price.toLocaleString('cs-CZ')} Kč</div>
+    <p class="modal-desc">${p.desc}</p>
+    <div class="variant-group">
+      <div class="variant-label">Velikost</div>
+      <div class="variant-options" id="sizeVariants">
+        ${p.sizes.map(s => `<button class="variant ${s===STATE.size?'selected':''}" onclick="selectSize('${s}')">${s}</button>`).join('')}
+      </div>
+    </div>
+    <div class="variant-group">
+      <div class="variant-label">Strana A / Hlavní barva</div>
+      <div class="variant-options" id="colorVariants">
+        ${p.colors.map(c => `<button class="variant ${c===STATE.color?'selected':''}" onclick="selectColor('${c}')" style="background:${c}; min-width:36px; width:36px; height:36px; padding:0; border-radius:50%;"></button>`).join('')}
+      </div>
+    </div>
+    <button class="modal-add" onclick="addToCart()">Přidat do košíku · ${p.price.toLocaleString('cs-CZ')} Kč</button>
+    <div class="modal-meta">
+      <div><span>Materiál</span><span>Recyklovaná bavlna 400 g/m²</span></div>
+      <div><span>Výroba</span><span>Made in Portugal</span></div>
+      <div><span>Doručení</span><span>4–6 týdnů (made-to-order)</span></div>
+      <div><span>Balení</span><span>Recyklovaný papír, bez plastů</span></div>
+    </div>
+  `;
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function selectSize(s) {
+  STATE.size = s;
+  document.querySelectorAll('#sizeVariants .variant').forEach(b => {
+    b.classList.toggle('selected', b.textContent.trim() === s);
+  });
+}
+
+function selectColor(c) {
+  STATE.color = c;
+  document.querySelectorAll('#colorVariants .variant').forEach(b => {
+    b.classList.toggle('selected', b.style.background.includes(c.toLowerCase()) || b.style.backgroundColor === c);
+  });
+}
+
+function addToCart() {
+  const p = STATE.currentProduct;
+  STATE.cart.push({ ...p, size: STATE.size, color: STATE.color, lineId: Date.now() });
+  renderCart();
+  showToast('Přidáno do košíku ✓');
+  closeModal();
+}
+
+function removeFromCart(lineId) {
+  STATE.cart = STATE.cart.filter(i => i.lineId !== lineId);
+  renderCart();
+}
+
+function renderCart() {
+  document.getElementById('cartCount').textContent = STATE.cart.length || '';
+  const items = document.getElementById('cartItems');
+  if (STATE.cart.length === 0) {
+    items.innerHTML = '<div class="cart-empty">Tvůj košík je prázdný.<br><span style="font-size:0.85rem; opacity:0.7;">Začni s první kolekcí.</span></div>';
+  } else {
+    items.innerHTML = STATE.cart.map(i => `
+      <div class="cart-item">
+        <div class="cart-item-img">${getProductSVG(i)}</div>
+        <div>
+          <div class="cart-item-name">${i.name}</div>
+          <div class="cart-item-variant">${i.size} · ${i.color === '#0F1B17' ? 'Tmavá' : 'Světlá'}</div>
+          <div class="cart-item-price">${i.price.toLocaleString('cs-CZ')} Kč</div>
+        </div>
+        <button class="cart-item-remove" onclick="removeFromCart(${i.lineId})">✕</button>
+      </div>
+    `).join('');
+  }
+  const total = STATE.cart.reduce((s, i) => s + i.price, 0);
+  document.getElementById('cartTotal').textContent = total.toLocaleString('cs-CZ') + ' Kč';
+}
+
+function toggleCart() {
+  document.getElementById('cartDrawer').classList.toggle('open');
+  document.getElementById('cartOverlay').classList.toggle('show');
+}
+
+function checkout() {
+  if (STATE.cart.length === 0) { showToast('Košík je prázdný'); return; }
+  showToast('Přesměrování k pokladně...');
+  setTimeout(() => {
+    alert('Demo: Tady by byla skutečná Shopify pokladna.\n\nObjednávka: ' + STATE.cart.length + ' položek\nCelkem: ' + STATE.cart.reduce((s,i)=>s+i.price,0).toLocaleString('cs-CZ') + ' Kč');
+  }, 800);
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+renderProducts();
+renderCart();
+
+// Render hero hoodie with realistic SVG
+document.getElementById('heroHoodie').innerHTML = hoodieSVG('hoodie3');
+</script>
+</body>
+</html>
